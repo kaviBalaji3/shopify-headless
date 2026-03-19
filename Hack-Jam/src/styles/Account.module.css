@@ -1,0 +1,312 @@
+.page {
+  min-height: 100vh;
+  padding: 2rem 1.5rem 4rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  font-size: 0.95rem;
+  color: var(--ink-3);
+  gap: 0.75rem;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--parchment-3);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.accountCard {
+  background: var(--white);
+  border: 1px solid var(--parchment-3);
+  border-radius: var(--radius);
+  padding: 1.75rem 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.accountTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.accountName {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.accountMeta {
+  font-size: 0.9rem;
+  color: var(--ink-3);
+  margin-top: 0.35rem;
+}
+
+.accountActions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.btnSecondary {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1.5px solid var(--parchment-3);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-2);
+  transition: var(--transition);
+}
+
+.btnSecondary:hover {
+  border-color: var(--ink-2);
+  background: var(--parchment);
+}
+
+.btnLogout {
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--white);
+  transition: var(--transition);
+}
+
+.btnLogout:hover {
+  background: var(--ink-2);
+  border-color: var(--ink-2);
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--ink);
+  margin-bottom: 1.25rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.viewToggle {
+  display: flex;
+  background: var(--parchment-2);
+  border-radius: var(--radius-sm);
+  padding: 3px;
+  gap: 2px;
+}
+
+.viewToggle button {
+  padding: 0.35rem 0.85rem;
+  background: transparent;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-3);
+  transition: var(--transition);
+}
+
+.viewToggle button.active {
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+.controls select {
+  padding: 0.45rem 0.85rem;
+  border: 1.5px solid var(--parchment-3);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--ink-2);
+  background: var(--white);
+  cursor: pointer;
+  transition: var(--transition);
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%237a7570' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.7rem center;
+  padding-right: 2rem;
+}
+
+.controls select:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.ordersGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.ordersList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.orderCard {
+  background: var(--white);
+  border: 1.5px solid var(--parchment-3);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.orderCard:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.9rem;
+}
+
+.orderNumber {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.orderDate {
+  font-size: 0.8rem;
+  color: var(--ink-3);
+  margin-top: 0.2rem;
+}
+
+.orderTotal {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--ink);
+}
+
+.orderBadges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+  border: 1.5px solid;
+}
+
+.badge.paid { background: var(--success-light); color: var(--success); border-color: #b8dfc9; }
+.badge.pending { background: #fff8e6; color: #8a6200; border-color: #f0d080; }
+.badge.fulfilled { background: var(--success-light); color: var(--success); border-color: #b8dfc9; }
+.badge.unfulfilled { background: #fdeaea; color: var(--error); border-color: #f0b8b8; }
+.badge.unknown { background: var(--parchment-2); color: var(--ink-3); border-color: var(--parchment-3); }
+
+.noOrders {
+  text-align: center;
+  color: var(--ink-3);
+  padding: 3rem 0;
+  font-size: 0.95rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 2rem;
+}
+
+.pagination button {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  border: 1.5px solid var(--parchment-3);
+  font-size: 0.85rem;
+  color: var(--ink-2);
+  transition: var(--transition);
+}
+
+.pagination button:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pagination button.activePage {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+  font-weight: 600;
+}
+
+.pagination button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 1.25rem 1rem 3rem;
+  }
+
+  .accountCard {
+    padding: 1.25rem;
+  }
+
+  .accountTop {
+    flex-direction: column;
+  }
+
+  .accountActions {
+    width: 100%;
+  }
+
+  .btnSecondary, .btnLogout {
+    flex: 1;
+    text-align: center;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .controls select {
+    width: 100%;
+  }
+
+  .ordersGrid {
+    grid-template-columns: 1fr;
+  }
+}
